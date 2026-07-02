@@ -5,6 +5,8 @@ A React MVP demonstrating UI/server pairing, active property context management,
 ## Quick Start
 
 ```bash
+git clone https://github.com/data-baze/property-app.git
+cd property-app
 npm install
 npm run dev
 ```
@@ -49,10 +51,10 @@ src/
 
 The app is seeded with **22 properties** (generated in `src/utils/data.ts`). Role assignments follow an odd/even rule:
 
-| Properties | Role |
-|------------|---------|
-| Odd-numbered (`prop-001`, `prop-003`, … `prop-021`) | Manager |
-| Even-numbered (`prop-002`, `prop-004`, … `prop-022`) | Tenant |
+| Properties                                           | Role    |
+| ---------------------------------------------------- | ------- |
+| Odd-numbered (`prop-001`, `prop-003`, … `prop-021`)  | Manager |
+| Even-numbered (`prop-002`, `prop-004`, … `prop-022`) | Tenant  |
 
 To test manager-only features (the "Perform Manager Action" button and Dev Control downgrade flow), select any odd-numbered property from the Property Picker.
 
